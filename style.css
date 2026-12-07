@@ -389,9 +389,11 @@ button:active,
 	width: auto;
 }
 .nav-menu > li > a {
-	color: var(--purple-dark);
 	font-weight: 700;
 	text-transform: uppercase;
+}
+.main-navigation ul.menu a {
+	display: block;
 }
 #menu-primary .sub-menu {
 	width: 250px;
@@ -412,7 +414,7 @@ button:active,
 
 @media screen and (min-width:801px) {
 	#menu-primary .mega-menu > .sub-menu {
-		width: calc( 500px + var(--gap));
+		width: calc( 450px + (1.5 * var(--gap)));
 		display: flex;
 		flex-direction: row;
 		flex-wrap: wrap;
@@ -458,15 +460,39 @@ button:active,
 }
 
 /* MOBILE NAV */
-@media screen and (max-width: 800px) {
+@media screen and (max-width:800px) {
 	.main-navigation {
 		z-index: 100;
 	}
+	.main-navigation ul.nav-menu {
+		padding-bottom: calc( 2 * var(--gap));
+	}
+	.admin-bar .main-navigation > .menu-primary-container {
+		padding-bottom: var(--gap);
+	}
+	.main-navigation.toggled > .menu-primary-container {
+		overflow-y: scroll;
+	}
+	.main-navigation ul.menu a {
+		min-height: unset;
+	}
+	.main-navigation ul ul {
+		float: none;
+	}
 	#menu-primary .sub-menu {
 		width: 100%;
-		column-count: 2;
+		/* column-count: 2; */
+	}
+	.main-navigation ul.nav-menu .sub-menu {
+		position: static;
+		padding-left: var(--gap);
+		box-shadow: none;
+	}
+	.mega-menu > .sub-menu {
+		border-top: none;
 	}
 }
+
 
 /* FOOTER */
 .site-footer-wrap {
@@ -1004,6 +1030,7 @@ div.warranty-images:not(.alignfull):not(.alignwide) {
 		transparent 9px
 	);
 	color: var(--white);
+	margin-bottom: 0;
 }
 .location-hero > .wp-block-group__inner-container {
 	max-width: var(--alignwide);
@@ -1133,6 +1160,7 @@ p.trustbar-item:not(.alignfull):not(.alignwide) {
 .location-storm {
 	background: var(--red);
 	color: var(--white);
+	margin-bottom: 0;
 }
 .location-storm > .wp-block-group__inner-container {
 	max-width: var(--alignwide);
@@ -1203,6 +1231,7 @@ div.storm-cards:not(.alignfull):not(.alignwide) {
 /* SERVICES — light band with white cards */
 .location-services {
 	background: var(--grey-vlight);
+	margin-bottom: 0;
 }
 .location-services h2 {
 	margin-top: 0;
@@ -1337,7 +1366,7 @@ p.warranty-term-badge:not(.alignfull):not(.alignwide) {
 	margin-bottom: 0;
 
 	a {
-		font-size: var(--font-size-sm);
+		/* font-size: var(--font-size-sm); */
 		font-weight: 700;
 		color: var(--red);
 	}
