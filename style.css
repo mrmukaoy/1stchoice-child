@@ -202,6 +202,9 @@ article.page .entry-footer {
 	padding: 0;
 	max-width: 300px;
 }
+.site-header .site-title {
+	width: auto !important;
+}
 @media screen and (max-width:600px) {
 	.site-header .site-branding {
 		max-width: 50%;
@@ -1485,6 +1488,16 @@ p.warranty-term-badge:not(.alignfull):not(.alignwide) {
 	flex: 1 1 clamp( 220px, calc( 33% - var(--gap)), 340px);
 	min-height: 150px;
 }
+.pgc-rev-lb-b-view.pgc-next-show .pgc-rev-lb-b-next-prev-button.next,
+.pgc-rev-lb-b-view.pgc-prev-show .pgc-rev-lb-b-next-prev-button.prev {
+	width: initial;
+}
+.pgc-rev-lb-b-view .pgc-rev-lb-b-header * {
+	width: unset !important;
+}
+.pgc-rev-item-menu-view.pgc-rev-item-menu-type-thumb .pgc-rev-item-menu-button {
+	width: unset;
+}
 
 /* SERVICE AREAS HUB — directory of every location page */
 .service-areas {
@@ -2397,4 +2410,14 @@ h2.red-border {
 	width: 100%;
 	max-width: var(--aligndefault);
 	margin-top: 2rem;
+}
+
+.tborder {
+	border-top: solid 12px var(--text);
+}
+.tborder.red {
+	border-top-color: var(--red);
+}
+.tborder.gold {
+	border-top-color: var(--gold);
 }
