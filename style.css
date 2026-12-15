@@ -606,6 +606,7 @@ button:active,
 	margin: 0;
 
 	a {
+		position: relative;
 		display: block;
 		margin: 0;
 		padding: 0;
@@ -910,6 +911,11 @@ div.warranty-images:not(.alignfull):not(.alignwide) {
 	flex: 1 1 420px;
 	gap: var(--gap);
 	align-items: stretch;
+}
+@media screen and (max-width:800px) {
+	div.warranty-images:not(.alignfull):not(.alignwide) {
+		flex-direction: column;
+	}
 }
 .warranty-images .wp-block-image,
 .insurance-image {
@@ -2420,4 +2426,12 @@ h2.red-border {
 }
 .tborder.gold {
 	border-top-color: var(--gold);
+}
+
+/* NINJA FORMS */
+.one-half {
+	width: 47% !important;
+}
+.one-half.first {
+	margin-left: 0 !important;
 }
